@@ -23,11 +23,3 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
-
-# Data files (optional - remove if you want to upload data)
-*.csv
-*.xlsx
-*.xls
-
-# Reports (optional)
-reports/
